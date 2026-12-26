@@ -1,8 +1,17 @@
-# Weather-App
-A Simple Website that tells you the weather.<br><br>
+# Weather App
 
+A web page that shows the weather in any city: the temperature, the day's low and high, and the sky. Built in September 2021 with plain JavaScript and OpenWeather.
 
-Just enter the site below and See the weather!<br>
-https://weather-app-a.netlify.app/<br><br>
+## Run it
 
-Created By AlPHA With ❤️
+You need a free key from [OpenWeather](https://openweathermap.org/api).
+
+1. Download or clone this repo.
+2. Copy `config.example.js` to `config.js` and put your key between the quotes.
+3. Open `index.html` in a browser, type a city and press Enter.
+
+The key sits in the page, so anyone who can open the page can read it. Keep the page on your own computer.
+
+It wasn't tested with a live key in December 2026.
+
+Amir Soleimanian

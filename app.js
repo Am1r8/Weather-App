@@ -1,6 +1,6 @@
 
 const api = {
-    key: "bbeac64cfcccb55a846070e17439f18f",
+    key: typeof API_KEY === "undefined" ? "" : API_KEY,
     base: "https://api.openweathermap.org/data/2.5/weather?", 
 }
 
@@ -23,6 +23,10 @@ document.getElementById("date").innerHTML = date.format("Mo MMM YYYY dddd, h:mm:
 
 
 function getWeather(city) {
+    if (!api.key) {
+        alert("Add your OpenWeather key to config.js first. The README says how.");
+        return;
+    }
     fetch(`${api.base}q=${city}&appid=${api.key}&units=metric`)   // format for calling api is given on the web docs
                                                                   // units=metric used for celcius, if you remove it the temperature would be in Fahrenheit
     .then(details => {
